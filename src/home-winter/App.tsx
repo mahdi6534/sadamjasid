@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Flame, MapPin, Phone } from "lucide-react";
 import {
   DorhLogo,
@@ -14,7 +14,6 @@ import {
   PACKAGES,
   PHONE_HREF,
   PHONE_LOCAL,
-  buildWhatsAppPackageUrl,
 } from "./data/packages";
 import {
   initAttributionTracking,
@@ -22,16 +21,8 @@ import {
 } from "./utils/tracking";
 
 export function App() {
-  const [showFloatingWa, setShowFloatingWa] = useState(false);
-
   useEffect(() => {
     initAttributionTracking();
-
-    const onScroll = () => {
-      setShowFloatingWa(window.scrollY > 420);
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   const handleHeroWhatsApp = () => {
@@ -74,19 +65,25 @@ export function App() {
     });
   };
 
-  const handleFloatingWhatsApp = () => {
+  const handleStickyWhatsApp = () => {
     trackBookingIntentClick({
-      packageId: "floating_whatsapp",
-      packageName: "واتساب عائم — الجوال",
+      packageId: "sticky_whatsapp",
+      packageName: "واتساب — الشريط السفلي الثابت",
       packagePrice: 199,
       buttonType: "WhatsApp",
       placement: "floating_mobile",
     });
   };
 
-  const floatingWaHref = buildWhatsAppPackageUrl(
-    "السلام عليكم، أرغب بالاستفسار عن باقات شتوية درّة سبا المنزلية في الرياض."
-  );
+  const handleStickyPhone = () => {
+    trackBookingIntentClick({
+      packageId: "sticky_phone",
+      packageName: "اتصال — الشريط السفلي الثابت",
+      packagePrice: null,
+      buttonType: "Phone",
+      placement: "floating_mobile",
+    });
+  };
 
   return (
     <div
@@ -246,19 +243,28 @@ export function App() {
         </div>
       </footer>
 
-      {/* Small Non-Intrusive Floating WhatsApp Button on Mobile Only */}
-      {showFloatingWa && (
-        <a
-          href={floatingWaHref}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={handleFloatingWhatsApp}
-          aria-label="تواصل عبر واتساب للحجز"
-          className="sm:hidden fixed bottom-3.5 left-3.5 z-30 w-11 h-11 rounded-full bg-[#22c15e] text-white shadow-lg border-2 border-white flex items-center justify-center active:scale-95 transition"
-        >
-          <WhatsAppIcon className="w-5 h-5" />
-        </a>
-      )}
+      {/* ===== STICKY MOBILE — نسخة من شريط صفحة المنزل ===== */}
+      <div className="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-white/96 backdrop-blur-xl border-t border-[#0f2340]/10 px-3 pt-2 pb-[max(0.6rem,env(safe-area-inset-bottom))] shadow-[0_-10px_30px_rgba(15,35,64,0.12)]">
+        <div className="grid grid-cols-2 gap-2">
+          <a
+            href={HERO_WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={handleStickyWhatsApp}
+            className="flex items-center justify-center gap-1.5 rounded-xl bg-[#22c15e] text-white font-extrabold text-[13.5px] py-3"
+          >
+            <WhatsAppIcon className="w-4 h-4" /> واتساب • قسّطها
+          </a>
+          <a
+            href={PHONE_HREF}
+            onClick={handleStickyPhone}
+            className="flex items-center justify-center gap-1.5 rounded-xl bg-[#0f2340] text-white font-extrabold text-[13.5px] py-3"
+          >
+            <Phone className="w-4 h-4" /> اتصال فوري
+          </a>
+        </div>
+      </div>
+      <div className="h-[70px] sm:hidden" />
     </div>
   );
 }
