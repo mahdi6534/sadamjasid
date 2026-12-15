@@ -1,0 +1,407 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Hacen Tunisia Lt";
+  src: url("https://arbfonts.com//wp-content/fonts/misc//Hacen-Tunisia-Lt.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root,
+  [data-theme="model-a"] {
+    --font-display: "Hacen Tunisia Lt", "Cairo", "Tajawal", sans-serif;
+    --font-sans: "Hacen Tunisia Lt", "Tajawal", "Cairo", sans-serif;
+
+    /* Model A: Authentic Durat Al-Masaj (durtalmsaj.sa) Light Cream, Antique Gold & Olive */
+    --bg-page: #faf8f3;
+    --bg-section-alt: #f3ede0;
+    --bg-header: rgba(252, 250, 246, 0.94);
+    --bg-card: #fffdf8;
+    --bg-card-elevated: #fffaf0;
+    --bg-price-box: linear-gradient(135deg, #fbf7ec, #f3e8cf);
+    --bg-badge: #fbf6ea;
+    --bg-pill: #f5efe1;
+    --bg-sticky: rgba(252, 250, 246, 0.96);
+
+    --border-subtle: #e5dac2;
+    --border-card: #d9c9aa;
+    --border-gold: #b9965a;
+    --border-dashed: #cfb98f;
+
+    --brand-gold: #a68751;
+    --brand-gold-dark: #74572e;
+    --brand-gold-deep: #5e441d;
+    --brand-gold-light: #e8d6af;
+    --brand-olive: #5a6f56;
+    --brand-olive-dark: #445a40;
+    --brand-olive-bg: #eef2ec;
+    --brand-olive-border: #b8cbb3;
+
+    --ink-heading: #3f3e32;
+    --ink-title: #5b4523;
+    --ink-body: #625b4b;
+    --ink-muted: #847964;
+    --ink-price: #74572e;
+    --ink-save-bg: #74572e;
+    --ink-save-text: #fff9ed;
+
+    --hero-overlay-top: rgba(250, 248, 243, 0.90);
+    --hero-overlay-mid: rgba(250, 248, 243, 0.78);
+    --hero-overlay-bot: #faf8f3;
+    --hero-radial: rgba(166, 135, 81, 0.14);
+
+    --card-shadow: 0 10px 28px rgba(82, 65, 34, 0.08);
+    --card-shadow-hover: 0 14px 34px rgba(138, 106, 51, 0.16);
+    --sticky-shadow: 0 -8px 28px rgba(68, 54, 28, 0.12);
+
+    --risk-bg: linear-gradient(180deg, #fffaf0 0%, #f6efe0 100%);
+    --risk-border: #c9a558;
+    --risk-ribbon-bg: #f1e3c4;
+    --risk-ribbon-text: #6b4514;
+    --risk-factor-bg: #ffffff;
+    --risk-danger-text: #b43c1a;
+    --risk-accent-text: #9c5b15;
+    --risk-solution-bg: #edf3ec;
+    --risk-solution-border: #9fb898;
+    --risk-solution-title: #334c2e;
+    --risk-solution-text: #466041;
+
+    --review-avatar-bg: #efe3c8;
+    --review-avatar-text: #614920;
+
+    --scroll-track: #f3ede0;
+    --scroll-thumb: #c9b28a;
+  }
+
+  [data-theme="model-b"] {
+    /* Model B: Warm Winter Masculine Luxury (Cedarwood, Espresso Walnut, Spiced Amber & Cream Gold — NOT harsh black!) */
+    --bg-page: #241b14;
+    --bg-section-alt: #2b2017;
+    --bg-header: rgba(36, 27, 20, 0.94);
+    --bg-card: #32251b;
+    --bg-card-elevated: #3c2c20;
+    --bg-price-box: linear-gradient(135deg, #3e2e20, #2c2118);
+    --bg-badge: rgba(58, 42, 29, 0.92);
+    --bg-pill: #3a2a1e;
+    --bg-sticky: rgba(34, 25, 18, 0.96);
+
+    --border-subtle: rgba(218, 174, 102, 0.22);
+    --border-card: rgba(218, 174, 102, 0.34);
+    --border-gold: #d9a452;
+    --border-dashed: rgba(226, 175, 97, 0.45);
+
+    --brand-gold: #d9a452;
+    --brand-gold-dark: #f2cf84;
+    --brand-gold-deep: #be7b31;
+    --brand-gold-light: #f6dc9b;
+    --brand-olive: #68a363;
+    --brand-olive-dark: #86efac;
+    --brand-olive-bg: rgba(30, 62, 37, 0.55);
+    --brand-olive-border: rgba(74, 222, 128, 0.35);
+
+    --ink-heading: #fdf5e7;
+    --ink-title: #f5dfb2;
+    --ink-body: #e2d3ba;
+    --ink-muted: #c2b095;
+    --ink-price: #f9db92;
+    --ink-save-bg: #a35a20;
+    --ink-save-text: #fff7e6;
+
+    --hero-overlay-top: rgba(36, 27, 20, 0.80);
+    --hero-overlay-mid: rgba(42, 31, 22, 0.68);
+    --hero-overlay-bot: #241b14;
+    --hero-radial: rgba(226, 146, 63, 0.22);
+
+    --card-shadow: 0 12px 32px rgba(18, 12, 8, 0.42);
+    --card-shadow-hover: 0 16px 38px rgba(14, 9, 5, 0.56);
+    --sticky-shadow: 0 -10px 32px rgba(15, 10, 6, 0.58);
+
+    --risk-bg: linear-gradient(180deg, #3a271a 0%, #2b1d14 100%);
+    --risk-border: rgba(226, 138, 63, 0.55);
+    --risk-ribbon-bg: rgba(217, 122, 43, 0.22);
+    --risk-ribbon-text: #fde3b4;
+    --risk-factor-bg: rgba(58, 41, 29, 0.85);
+    --risk-danger-text: #ff9c78;
+    --risk-accent-text: #f6b95b;
+    --risk-solution-bg: rgba(28, 56, 36, 0.62);
+    --risk-solution-border: rgba(74, 222, 128, 0.38);
+    --risk-solution-title: #dcfce7;
+    --risk-solution-text: #c2f5d0;
+
+    --review-avatar-bg: #463222;
+    --review-avatar-text: #f6d893;
+
+    --scroll-track: #241b14;
+    --scroll-thumb: #6f5236;
+  }
+
+  html {
+    direction: rtl;
+    scroll-behavior: smooth;
+    background-color: var(--bg-page);
+    color: var(--ink-heading);
+    font-family: var(--font-sans);
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--ink-heading);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Shimmer Keyframes for Dual Conversion Buttons */
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(140%) skewX(-24deg);
+  }
+  55% {
+    transform: translateX(-180%) skewX(-24deg);
+  }
+  100% {
+    transform: translateX(-180%) skewX(-24deg);
+  }
+}
+
+@keyframes shimmerSweepDelayed {
+  0% {
+    transform: translateX(140%) skewX(-24deg);
+  }
+  15% {
+    transform: translateX(140%) skewX(-24deg);
+  }
+  70% {
+    transform: translateX(-180%) skewX(-24deg);
+  }
+  100% {
+    transform: translateX(-180%) skewX(-24deg);
+  }
+}
+
+@keyframes royalBorderGlowLight {
+  0%, 100% {
+    box-shadow:
+      0 0 0 1px rgba(185, 150, 90, 0.72),
+      0 0 22px rgba(185, 146, 72, 0.24),
+      0 14px 36px rgba(84, 66, 30, 0.14);
+  }
+  50% {
+    box-shadow:
+      0 0 0 2px rgba(166, 124, 55, 0.96),
+      0 0 34px rgba(196, 152, 68, 0.38),
+      0 18px 44px rgba(84, 66, 30, 0.22);
+  }
+}
+
+@keyframes royalBorderGlowWarm {
+  0%, 100% {
+    box-shadow:
+      0 0 0 1px rgba(235, 194, 108, 0.72),
+      0 0 26px rgba(217, 138, 43, 0.28),
+      0 16px 40px rgba(18, 12, 7, 0.55);
+  }
+  50% {
+    box-shadow:
+      0 0 0 2px rgba(247, 217, 134, 0.96),
+      0 0 42px rgba(226, 152, 54, 0.48),
+      0 20px 50px rgba(18, 12, 7, 0.68);
+  }
+}
+
+@keyframes badgePulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(185, 130, 48, 0.36);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(185, 130, 48, 0);
+  }
+}
+
+@keyframes subtleCardShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes steamFloat {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.14;
+  }
+  50% {
+    transform: translateY(-22px) scale(1.06);
+    opacity: 0.24;
+  }
+  100% {
+    transform: translateY(-44px) scale(1.12);
+    opacity: 0;
+  }
+}
+
+/* Shimmer Gold/Amber Call Button */
+.btn-shimmer-gold {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #9d7432 0%, #c99a45 48%, #8b6324 100%);
+  color: #fffaf0;
+  border: 1px solid rgba(255, 232, 175, 0.55);
+  box-shadow:
+    0 5px 18px rgba(138, 100, 36, 0.28),
+    inset 0 1px 0 rgba(255, 245, 214, 0.42);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+[data-theme="model-b"] .btn-shimmer-gold {
+  background: linear-gradient(135deg, #c9862a 0%, #eab95c 46%, #b26e1b 100%);
+  color: #201407;
+  box-shadow:
+    0 6px 20px rgba(217, 138, 43, 0.34),
+    inset 0 1px 0 rgba(255, 245, 214, 0.5);
+}
+
+.btn-shimmer-gold::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 48%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 250, 232, 0.55) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: shimmerSweep 3.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+  pointer-events: none;
+}
+
+.btn-shimmer-gold:hover {
+  filter: brightness(1.05);
+}
+
+.btn-shimmer-gold:active {
+  transform: scale(0.98);
+}
+
+/* Shimmer WhatsApp Green Button */
+.btn-shimmer-whatsapp {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #169447 0%, #25d366 48%, #127c3b 100%);
+  color: #ffffff;
+  border: 1px solid rgba(134, 239, 172, 0.45);
+  box-shadow:
+    0 5px 18px rgba(30, 168, 83, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-shimmer-whatsapp::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 48%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.44) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: shimmerSweepDelayed 3.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+  pointer-events: none;
+}
+
+.btn-shimmer-whatsapp:hover {
+  filter: brightness(1.05);
+}
+
+.btn-shimmer-whatsapp:active {
+  transform: scale(0.98);
+}
+
+/* Special Glowing Full-Width Card for Package #2 */
+.royal-glow-card {
+  position: relative;
+  border: 1.5px solid #b9965a;
+  background: linear-gradient(145deg, #fffaf0 0%, #f6edda 55%, #fff8ea 100%);
+  animation: royalBorderGlowLight 3.6s ease-in-out infinite;
+}
+
+[data-theme="model-b"] .royal-glow-card {
+  border: 1.5px solid #e7c275;
+  background: linear-gradient(145deg, #432f1e 0%, #2f2218 55%, #3d2b1b 100%);
+  animation: royalBorderGlowWarm 3.6s ease-in-out infinite;
+}
+
+.royal-glow-shimmer-bg {
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(196, 152, 68, 0.08) 40%,
+    rgba(235, 200, 120, 0.16) 50%,
+    rgba(196, 152, 68, 0.08) 60%,
+    transparent 80%
+  );
+  background-size: 220% 100%;
+  animation: subtleCardShimmer 6s linear infinite;
+}
+
+.badge-pulse {
+  animation: badgePulse 2.4s infinite;
+}
+
+/* Soft Texture Pattern */
+.page-texture {
+  background-image:
+    radial-gradient(rgba(166, 135, 81, 0.06) 1px, transparent 0),
+    radial-gradient(rgba(166, 135, 81, 0.04) 1px, transparent 0);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+[data-theme="model-b"] .page-texture {
+  background-image:
+    radial-gradient(rgba(231, 195, 118, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(217, 138, 43, 0.035) 1px, transparent 0);
+}
+
+.steam-plume {
+  animation: steamFloat 7s ease-in-out infinite;
+}
+
+.steam-plume-slow {
+  animation: steamFloat 9.5s ease-in-out infinite 2s;
+}
+
+/* Discount Strike */
+.price-old {
+  text-decoration: line-through;
+  text-decoration-color: rgba(210, 56, 48, 0.78);
+  text-decoration-thickness: 1.5px;
+}
+
+/* Scrollbar polish */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 3px;
+}

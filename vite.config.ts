@@ -13,7 +13,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     {
-      name: "rewrite-home-route",
+      name: "rewrite-page-routes",
       configureServer(server) {
         server.middlewares.use((req, res, next) => {
           if (req.url === "/home") {
@@ -24,6 +24,9 @@ export default defineConfig({
           }
           if (req.url === "/home-winter") {
             req.url = "/home-winter/";
+          }
+          if (req.url === "/al-yasmin") {
+            req.url = "/al-yasmin/";
           }
           next();
         });
@@ -42,6 +45,7 @@ export default defineConfig({
         home: path.resolve(__dirname, "home/index.html"),
         gifts: path.resolve(__dirname, "gifts/index.html"),
         homeWinter: path.resolve(__dirname, "home-winter/index.html"),
+        alYasmin: path.resolve(__dirname, "al-yasmin/index.html"),
       },
     },
   },

@@ -1,5 +1,7 @@
 # Content And Booking
 
+- The `/al-yasmin/` landing page is based on the separately supplied landing-page project and is kept in `src/al-yasmin/`; its original package, offer, and branch copy is preserved. Its winter-joint section describes relaxation and muscle tension relief without promising cartilage protection or injury prevention. Confirm current offer terms and business claims before publication, as with other campaign copy.
+
 - `src/App.tsx`: Model A RTL landing page, all 16 fully visible package cards, category anchor navigation, mobile navigation, home-service section, branch maps and persistent booking dock.
 - `src/data.ts`: All 16 services, WhatsApp message generation, contact numbers, five review excerpts and five branch locations.
 - `src/components/ReviewCarousel.tsx`: Swipeable RTL carousel with autoplay, pause, keyboard navigation and expandable review text.
