@@ -1,0 +1,416 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Cairo", "Tajawal", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Tajawal", "Cairo", ui-sans-serif, system-ui, sans-serif;
+
+    /* الهوية البصرية الكريمية المعتمدة لدرة المساج */
+    --bg-page: #faf8f3;
+    --bg-section-alt: #f3ede0;
+    --bg-header: rgba(252, 250, 246, 0.94);
+    --bg-card: #fffdf8;
+    --bg-card-elevated: #fffaf0;
+    --bg-price-box: linear-gradient(135deg, #fbf7ec 0%, #f3e8cf 100%);
+    --bg-badge: rgba(251, 246, 234, 0.95);
+    --bg-pill: #f5efe1;
+    --bg-sticky: rgba(252, 250, 246, 0.96);
+
+    --border-subtle: #e5dac2;
+    --border-card: #d9c9aa;
+    --border-gold: #b9965a;
+    --border-dashed: #cfb98f;
+
+    --brand-gold: #a68751;
+    --brand-gold-dark: #74572e;
+    --brand-gold-deep: #5e441d;
+    --brand-gold-light: #e8d6af;
+
+    --brand-olive: #4e664a;
+    --brand-olive-dark: #3a5236;
+    --brand-olive-bg: #eef2ec;
+    --brand-olive-border: #b8cbb3;
+
+    --ink-heading: #3a382c;
+    --ink-title: #57401f;
+    --ink-body: #585142;
+    --ink-muted: #706552;
+    --ink-price: #6e5128;
+    --ink-save-bg: #74572e;
+    --ink-save-text: #fff9ed;
+
+    --hero-overlay-top: rgba(250, 248, 243, 0.84);
+    --hero-overlay-mid: rgba(250, 248, 243, 0.72);
+    --hero-overlay-bot: #faf8f3;
+    --hero-radial: rgba(166, 135, 81, 0.16);
+
+    --card-shadow: 0 10px 28px rgba(82, 65, 34, 0.08);
+    --card-shadow-hover: 0 16px 36px rgba(138, 106, 51, 0.17);
+    --sticky-shadow: 0 -8px 28px rgba(68, 54, 28, 0.13);
+
+    /* متغيرات قسم الوعي بالمشكلة والحل الشتوي (الهوية الكريمية) */
+    --risk-bg: linear-gradient(180deg, #fffaf0 0%, #f6efe0 100%);
+    --risk-border: #c9a558;
+    --risk-ribbon-bg: #f1e3c4;
+    --risk-ribbon-text: #6b4514;
+    --risk-factor-bg: #ffffff;
+    --risk-accent-text: #9c5b15;
+    --risk-solution-bg: #edf3ec;
+    --risk-solution-border: #9fb898;
+    --risk-solution-title: #334c2e;
+    --risk-solution-text: #466041;
+
+    --review-avatar-bg: #efe3c8;
+    --review-avatar-text: #5d451d;
+
+    --scroll-track: #f3ede0;
+    --scroll-thumb: #c9b28a;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-page);
+    color: var(--ink-heading);
+    font-family: var(--font-sans);
+    direction: rtl;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--ink-heading);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* أنماط اللمعان والتوهج الذهبي */
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(160%) skewX(-24deg);
+  }
+  55% {
+    transform: translateX(-200%) skewX(-24deg);
+  }
+  100% {
+    transform: translateX(-200%) skewX(-24deg);
+  }
+}
+
+@keyframes shimmerSweepDelayed {
+  0%,
+  16% {
+    transform: translateX(160%) skewX(-24deg);
+  }
+  72%,
+  100% {
+    transform: translateX(-200%) skewX(-24deg);
+  }
+}
+
+@keyframes royalBorderGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px rgba(185, 150, 90, 0.75),
+      0 0 24px rgba(185, 146, 72, 0.24),
+      0 14px 36px rgba(84, 66, 30, 0.14);
+  }
+  50% {
+    box-shadow:
+      0 0 0 2px rgba(166, 124, 55, 0.96),
+      0 0 38px rgba(196, 152, 68, 0.4),
+      0 18px 44px rgba(84, 66, 30, 0.22);
+  }
+}
+
+@keyframes subtleCardShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes badgePulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(185, 130, 48, 0.34);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(185, 130, 48, 0);
+  }
+}
+
+@keyframes steamFloat {
+  0% {
+    opacity: 0.14;
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    opacity: 0.24;
+    transform: translateY(-18px) scale(1.06);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-36px) scale(1.12);
+  }
+}
+
+/* زر الاتصال الذهبي الدافئ اللامع */
+.btn-shimmer-gold {
+  position: relative;
+  overflow: hidden;
+  color: #fffcf5;
+  text-shadow: 0 1px 2px rgba(52, 32, 7, 0.32);
+  background: linear-gradient(135deg, #986823 0%, #c89135 48%, #85581b 100%);
+  border: 1px solid rgba(255, 232, 175, 0.62);
+  box-shadow:
+    0 5px 18px rgba(138, 100, 36, 0.28),
+    inset 0 1px 0 rgba(255, 245, 214, 0.45);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.btn-shimmer-gold::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 50%;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 250, 232, 0.52) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: shimmerSweep 3.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+  will-change: transform;
+}
+
+.btn-shimmer-gold:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    0 8px 22px rgba(138, 100, 36, 0.36),
+    inset 0 1px 0 rgba(255, 245, 214, 0.55);
+}
+
+.btn-shimmer-gold:active {
+  transform: scale(0.98);
+}
+
+/* زر الواتساب الأخضر اللامع */
+.btn-shimmer-whatsapp {
+  position: relative;
+  overflow: hidden;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(8, 54, 24, 0.28);
+  background: linear-gradient(135deg, #138540 0%, #20bd5b 48%, #0f6f34 100%);
+  border: 1px solid rgba(134, 239, 172, 0.48);
+  box-shadow:
+    0 5px 18px rgba(30, 168, 83, 0.26),
+    inset 0 1px 0 rgba(255, 255, 255, 0.32);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.btn-shimmer-whatsapp::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 50%;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.44) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: shimmerSweepDelayed 3.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+  will-change: transform;
+}
+
+.btn-shimmer-whatsapp:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    0 8px 22px rgba(30, 168, 83, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+.btn-shimmer-whatsapp:active {
+  transform: scale(0.98);
+}
+
+/* بطاقة المساج الملكي الشامل VIP المضيئة */
+.royal-glow-card {
+  position: relative;
+  background: linear-gradient(145deg, #fffaf0 0%, #f5ebd5 52%, #fff8e8 100%);
+  border: 1.5px solid #b9965a;
+  animation: royalBorderGlow 3.6s ease-in-out infinite;
+}
+
+.royal-glow-shimmer-bg {
+  background: linear-gradient(
+      110deg,
+      transparent 18%,
+      rgba(196, 152, 68, 0.09) 38%,
+      rgba(235, 200, 120, 0.2) 50%,
+      rgba(196, 152, 68, 0.09) 62%,
+      transparent 82%
+    )
+    0 0 / 220% 100%;
+  animation: subtleCardShimmer 6.2s linear infinite;
+}
+
+.spa-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--card-shadow);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+@media (hover: hover) {
+  .spa-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--card-shadow-hover);
+    border-color: var(--border-gold);
+  }
+}
+
+.badge-pulse {
+  animation: badgePulse 2.6s ease-in-out infinite;
+}
+
+.page-texture {
+  background-image:
+    radial-gradient(rgba(166, 135, 81, 0.065) 1px, transparent 0),
+    radial-gradient(rgba(166, 135, 81, 0.04) 1px, transparent 0);
+  background-position:
+    0 0,
+    16px 16px;
+  background-size: 32px 32px;
+}
+
+.steam-plume {
+  animation: steamFloat 7.5s ease-in-out infinite;
+}
+
+.price-old {
+  text-decoration: line-through rgba(196, 52, 42, 0.8);
+  text-decoration-thickness: 1.5px;
+}
+
+/* دمج ناعم لصورة قسم الوعي الشتوي مع خلفية البطاقة المتدرجة */
+.winter-awareness-photo {
+  -webkit-mask-image: linear-gradient(
+    to top,
+    transparent 0%,
+    rgba(0, 0, 0, 0.72) 10%,
+    #000 24%
+  );
+  mask-image: linear-gradient(
+    to top,
+    transparent 0%,
+    rgba(0, 0, 0, 0.72) 10%,
+    #000 24%
+  );
+}
+
+@media (min-width: 64rem) {
+  .winter-awareness-photo {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.45) 5%,
+      rgba(0, 0, 0, 0.9) 14%,
+      #000 24%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.45) 5%,
+      rgba(0, 0, 0, 0.9) 14%,
+      #000 24%
+    );
+  }
+}
+
+/* انتقال سلس لقسم باقي الخدمات */
+.accordion-grid {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.28s ease;
+}
+
+.accordion-grid[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-inner {
+  overflow: hidden;
+}
+
+/* تحسين شريط التمرير */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 3px;
+}
+
+/* تركيز واضح لإمكانية الوصول */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #8c6628;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn-shimmer-gold::after,
+  .btn-shimmer-whatsapp::after,
+  .royal-glow-card,
+  .royal-glow-shimmer-bg,
+  .badge-pulse,
+  .steam-plume {
+    animation: none !important;
+  }
+
+  .accordion-grid,
+  .spa-card {
+    transition: none !important;
+  }
+}

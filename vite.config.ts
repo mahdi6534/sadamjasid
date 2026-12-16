@@ -28,6 +28,12 @@ export default defineConfig({
           if (req.url === "/al-yasmin") {
             req.url = "/al-yasmin/";
           }
+          if (req.url === "/Irqah") {
+            req.url = "/Irqah/";
+          }
+          if (req.url === "/dhahrat-laban") {
+            req.url = "/dhahrat-laban/";
+          }
           next();
         });
       },
@@ -46,6 +52,8 @@ export default defineConfig({
         gifts: path.resolve(__dirname, "gifts/index.html"),
         homeWinter: path.resolve(__dirname, "home-winter/index.html"),
         alYasmin: path.resolve(__dirname, "al-yasmin/index.html"),
+        Irqah: path.resolve(__dirname, "Irqah/index.html"),
+        dhahratLaban: path.resolve(__dirname, "dhahrat-laban/index.html"),
       },
     },
   },

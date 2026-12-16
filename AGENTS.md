@@ -8,9 +8,11 @@ Arabic-first (RTL) marketing site for the Riyadh massage/spa brand "درة ال�
 - `/gifts/` → `gifts/index.html` → `src/gifts/main.tsx` → `src/gifts/App.tsx` — gift packages. Tailwind utilities + `src/gifts/index.css`.
 - `/home-winter/` → `home-winter/index.html` → `src/home-winter/main.tsx` → `src/home-winter/App.tsx` — winter redesign of the home-service landing (single-page, own Tailwind `src/home-winter/index.css`, images in `public/home-winter/images/`).
 - `/al-yasmin/` → `al-yasmin/index.html` → `src/al-yasmin/main.tsx` → `src/al-yasmin/App.tsx` — standalone branch landing copied from the supplied project; its images live in `public/al-yasmin/images/` and use `/al-yasmin/images/` URLs.
+- `/Irqah/` → `Irqah/index.html` → `src/irqah/main.tsx` → `src/irqah/App.tsx` — standalone Arqah branch landing; its images live in `public/Irqah/images/` and use `/Irqah/images/` URLs.
+- `/dhahrat-laban/` → `dhahrat-laban/index.html` → `src/labn/main.tsx` → `src/labn/App.tsx` — standalone Dhahrat Laban branch landing; its images live in `public/dhahrat-laban/images/` and use `/dhahrat-laban/images/` URLs.
 - The pages are self-contained: separate components and CSS entries. Only share code across the trees if a change really requires it.
-- The dev-only middleware in `vite.config.ts` rewrites `/home`, `/gifts`, `/home-winter`, and `/al-yasmin` to trailing-slash paths; production relies on the built directory `index.html` files.
-- Canonical/OG URLs use `https://durtalmsaj.sa`; root sitemap at `public/sitemap.xml` lists `/`, `/home/`, `/gifts/`, `/home-winter/`, and `/al-yasmin/`.
+- The dev-only middleware in `vite.config.ts` rewrites `/home`, `/gifts`, `/home-winter`, `/al-yasmin`, `/Irqah`, and `/dhahrat-laban` to trailing-slash paths; production relies on the built directory `index.html` files.
+- Canonical/OG URLs use `https://durtalmsaj.sa`; root sitemap at `public/sitemap.xml` lists `/`, `/home/`, `/gifts/`, `/home-winter/`, `/al-yasmin/`, `/Irqah/`, and `/dhahrat-laban/`.
 
 ## Commands
 - `npm run dev` / `npm run build` / `npm run preview`. Use npm: `node_modules` was installed by npm (`node_modules/.package-lock.json`), though `pnpm-lock.yaml` is also tracked — don't casually delete either lockfile.
