@@ -37,6 +37,9 @@ export default defineConfig({
           if (req.url === "/dhahrat-laban") {
             req.url = "/dhahrat-laban/";
           }
+          if (req.url === "/ash-shifa") {
+            req.url = "/ash-shifa/";
+          }
           next();
         });
       },
@@ -58,6 +61,7 @@ export default defineConfig({
         alYasmin: path.resolve(__dirname, "al-yasmin/index.html"),
         Irqah: path.resolve(__dirname, "Irqah/index.html"),
         dhahratLaban: path.resolve(__dirname, "dhahrat-laban/index.html"),
+        ashShifa: path.resolve(__dirname, "ash-shifa/index.html"),
       },
     },
   },
