@@ -25,6 +25,9 @@ export default defineConfig({
           if (req.url === "/home-winter") {
             req.url = "/home-winter/";
           }
+          if (req.url === "/winter") {
+            req.url = "/winter/";
+          }
           if (req.url === "/al-yasmin") {
             req.url = "/al-yasmin/";
           }
@@ -51,6 +54,7 @@ export default defineConfig({
         home: path.resolve(__dirname, "home/index.html"),
         gifts: path.resolve(__dirname, "gifts/index.html"),
         homeWinter: path.resolve(__dirname, "home-winter/index.html"),
+        winter: path.resolve(__dirname, "winter/index.html"),
         alYasmin: path.resolve(__dirname, "al-yasmin/index.html"),
         Irqah: path.resolve(__dirname, "Irqah/index.html"),
         dhahratLaban: path.resolve(__dirname, "dhahrat-laban/index.html"),
