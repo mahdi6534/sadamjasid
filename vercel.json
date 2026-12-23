@@ -19,7 +19,7 @@
       ]
     },
     {
-      "source": "/home/fonts/(.*)",
+      "source": "/(.+)/fonts/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "source": "/home/images/(.*)",
+      "source": "/(.+)/images/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "source": "/home/favicon(.*)",
+      "source": "/(.+)/favicon(.*)",
       "headers": [
         {
           "key": "Cache-Control",
