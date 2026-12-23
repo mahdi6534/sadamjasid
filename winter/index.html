@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="https://images.pexels.com/photos/38407789/pexels-photo-38407789.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=1250">
+  <link rel="preload" as="image" href="/winter/images/royal-warm-massage-v2.webp">
   <script>document.documentElement.classList.add('js');</script>
 
   <style>
@@ -2501,7 +2501,7 @@
         ],
         price: 140, old: 280, save: 140,
         photoId: 38407789,
-        imgW: 1000, imgH: 1250
+        imgW: 960, imgH: 1200
       };
 
       const massageList = [
@@ -2754,11 +2754,11 @@
         return typeof chip === 'string' ? chip : chip.text;
       }
 
-      /* Verified human-free photos: tools, warm oils, hot stones, empty steam chambers & hammams ONLY */
+      /* Winter package photos: local assets and verified Pexels images */
       const PHOTO_MAP = {
         'المساج الملكي الدافئ — باقة الشتاء الذهبية': {
-          id: 38407789, steam: true,
-          alt: 'أيدٍ تدلّك الزيت الدافئ على الظهر مع بخار متصاعد في جلسة سبا دافئة'
+          id: 38407789, steam: true, src: '/winter/images/royal-warm-massage-v2.webp',
+          alt: 'مساج ملكي دافئ بزيوت عطرية على يد أخصائي رجالي مع بخار دافئ وفوط قطنية'
         },
         'مساج الأحجار الساخنة والزيت الدافئ': {
           id: 6560292, steam: false, src: '/winter/images/مساج الاحجار الساخنه.webp',
