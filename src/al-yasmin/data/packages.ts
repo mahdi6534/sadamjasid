@@ -135,13 +135,6 @@ export const MAIN_PACKAGES: SpaPackage[] = [
 
 export const EXTRA_SERVICES: ExtraService[] = [
   {
-    id: "beldi-bath",
-    name: "الحمام المغربي بالصابون البلدي",
-    price: 100,
-    oldPrice: 200,
-    note: "بخار حار + تفريك عميق بالصابون البلدي المغربي",
-  },
-  {
     id: "warm-jacuzzi",
     name: "الجاكوزي الدافئ",
     price: 60,

@@ -2,7 +2,6 @@ import vipRoom from "./assets/images/vip-room.jpg";
 import comboSteam from "./assets/images/combo-steam.jpg";
 import hotStones from "./assets/images/hot-stones.jpg";
 import hammamRoyal from "./assets/images/hammam-royal.jpg";
-import beldiSoap from "./assets/images/beldi-soap.jpg";
 import winterRest from "./assets/images/winter-rest.jpg";
 
 export const PHONE_TEL = "tel:0531842740";
@@ -149,23 +148,6 @@ export const PHOTO_PACKAGES: PhotoPackage[] = [
       "صابون بلدي + أعشاب مغربية + طين البحر الميت",
       "تنظيف بشرة وحمام زيت للشعر وحركات مساجية دافئة",
       "أدوات استخدام واحد وتعقيم كامل بعد كل عميل",
-    ],
-  },
-  {
-    id: "pkg-beldi",
-    image: beldiSoap,
-    alt: "صابون بلدي مغربي وليفة نحاسية في جو دافئ",
-    badge: "خيار سريع وموفر | خصم 50%",
-    title: "باقة الحمام المغربي بالصابون البلدي",
-    price: 100,
-    old: 200,
-    save: 100,
-    desc: "تهيئة في غرفة البخار الحار وتنظيف كامل للجسم بالصابون البلدي المغربي لإزالة الجلد الميت وتدفئة الجسم بأفضل سعر في الحي.",
-    focus: "الجسم كاملاً بالصابون البلدي، مع تركيز على الظهر والأكتاف والأرجل لإزالة الجلد الميت.",
-    features: [
-      "تهيئة دافئة في غرفة بخار حار تطرد البرد",
-      "تنظيف كامل بالصابون البلدي المغربي الأصيل",
-      "إزالة الجلد الميت وانتعاش بأفضل سعر في الحي",
     ],
   },
 ];

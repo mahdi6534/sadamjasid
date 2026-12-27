@@ -206,28 +206,6 @@ export const GRID_PACKAGES: SpaPackage[] = [
     whatsappMessage:
       "أرغب بحجز باقة الحمام المغربي الملكي الشامل VIP (150 ريال) - فرع ظهرة لبن",
   },
-  {
-    id: "moroccan-beldi-soap",
-    badge: "خيار سريع وموفر | خصم 50%",
-    badgeTone: "gold",
-    title: "باقة الحمام المغربي بالصابون البلدي",
-    price: 100,
-    oldPrice: 200,
-    saved: 100,
-    image: "/dhahrat-laban/images/pkg-beldi-soap.jpg",
-    imageAlt:
-      "باقة الحمام المغربي بالصابون البلدي وليفة التقشير والبخار الحار في فرع ظهرة لبن",
-    imagePosition: "object-center",
-    description:
-      "تهيئة في غرفة البخار الحار وتنظيف كامل للجسم بالصابون البلدي المغربي لإزالة الجلد الميت وتدفئة الجسم بأفضل سعر في الحي.",
-    highlights: [
-      "تهيئة دافئة في غرفة بخار حار تطرد البرد",
-      "تنظيف كامل بالصابون البلدي المغربي الأصيل",
-      "إزالة الجلد الميت وانتعاش بأفضل سعر في الحي",
-    ],
-    whatsappMessage:
-      "أرغب بحجز باقة الحمام المغربي بالصابون البلدي (100 ريال) - فرع ظهرة لبن",
-  },
 ];
 
 export const EXTRA_SERVICES: ExtraService[] = [

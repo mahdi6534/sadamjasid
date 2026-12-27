@@ -283,14 +283,6 @@ export const EXTRA_SERVICES: ExtraService[] = [
     ],
   },
   {
-    id: "moroccan-beldi",
-    title: "الحمام المغربي بالصابون البلدي",
-    subtitle: "بخار حار وتنظيف تقليدي أصيل بالصابون البلدي",
-    category: "الحمام المغربي",
-    price: 100,
-    oldPrice: 200,
-  },
-  {
     id: "pedicure-both",
     title: "بديكير اليدين والقدمين",
     subtitle: "عناية متكاملة وتنظيف متقن وإزالة التشققات",

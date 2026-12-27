@@ -42,7 +42,7 @@ export const ExtraServicesAccordion: React.FC = () => {
               className="block text-[11px] sm:text-xs"
               style={{ color: "var(--ink-muted)" }}
             >
-              الحمام بالصابون البلدي · الجاكوزي الدافئ · البديكير · الشياتسو · الرفلكسلوجي
+              الجاكوزي الدافئ · البديكير · الشياتسو · الرفلكسلوجي
             </span>
           </div>
         </div>
