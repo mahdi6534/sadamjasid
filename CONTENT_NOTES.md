@@ -2,8 +2,8 @@
 
 - The `/al-yasmin/` landing page is based on the separately supplied landing-page project and is kept in `src/al-yasmin/`; its original package, offer, and branch copy is preserved. Its winter-joint section describes relaxation and muscle tension relief without promising cartilage protection or injury prevention. Confirm current offer terms and business claims before publication, as with other campaign copy.
 
-- `src/App.tsx`: Model A RTL landing page, all 16 fully visible package cards, category anchor navigation, mobile navigation, home-service section, branch maps and persistent booking dock.
-- `src/data.ts`: All 16 services, WhatsApp message generation, contact numbers, five review excerpts and five branch locations.
+- `src/App.tsx`: Model A RTL landing page, all 15 fully visible package cards, category anchor navigation, mobile navigation, home-service section, branch maps and persistent booking dock.
+- `src/data.ts`: All 15 services, WhatsApp message generation, contact numbers, five review excerpts and five branch locations.
 - `src/components/ReviewCarousel.tsx`: Swipeable RTL carousel with autoplay, pause, keyboard navigation and expandable review text.
 - `src/components/DelayedCallPrompt.tsx`: Dismissible call options appearing 35 seconds after the page mounts.
 - `src/index.css`: Responsive layouts, Arabic typography and iPhone safe-area support.
@@ -33,7 +33,7 @@ The full-width home-service section, labeled "دره سبا في بيتك", appe
 
 The photo-led cards use three columns on desktop, two on tablets and one on mobile. Special bundles use two columns on larger screens. Cards stretch within each row and use flexible inclusion lists to align the booking actions. Photos use reserved aspect ratios and lazy loading.
 
-All 16 package photos display a compact, single-line badge reading only "خصم 50%". A slow three-second gold glow brightens and dims without hiding the text; the animation is disabled for reduced-motion preferences. VIP and most-popular labels remain beside the package details.
+All 15 package photos display a compact, single-line badge reading only "خصم 50%". A slow three-second gold glow brightens and dims without hiding the text; the animation is disabled for reduced-motion preferences. VIP and most-popular labels remain beside the package details.
 
 The top-right logo uses a compact gold lotus and a two-line wordmark displaying the full name "درة المساج والتدليك الرياضي" without repeating the word for massage. Its smaller visual size retains a 44px minimum link height for touch use. The footer keeps its original larger logo sizing.
 

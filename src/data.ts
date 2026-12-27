@@ -185,19 +185,6 @@ export const services: Service[] = [
     ],
   },
   {
-    id: "beldi-hammam",
-    category: "hammam",
-    name: "الحمام المغربي بالصابون البلدي",
-    description: "بخار وصابون بلدي لتنظيف البشرة وإزالة الجلد الميت.",
-    image: "/images/الحمام المغربي بالصابون البلدي.webp",
-    priceBefore: 200,
-    priceAfter: 100,
-    includes: [
-      "تهيئة الجسم في غرفة البخار",
-      "تنظيف كامل الجسم بالصابون البلدي المغربي",
-    ],
-  },
-  {
     id: "groom-vip",
     category: "special",
     name: "الباقة الملكية الخاصة للعرسان",
